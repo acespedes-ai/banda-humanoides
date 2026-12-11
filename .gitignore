@@ -1,0 +1,5 @@
+# Grabacion de referencia con derechos de autor (no redistribuir)
+*.mp3
+# Grabaciones propias opcionales
+muestras/
+node_modules/
