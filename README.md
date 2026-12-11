@@ -76,16 +76,6 @@ node validacion/render_audio.js Am_blancas_simple_119bpm.json sonido=brasil  # o
 
 **Grabaciones reales:** si se ponen archivos WAV en una carpeta `muestras/` (`pandero_golpe.wav`, `pandero_sacudida.wav`, `bongo_macho.wav`, `bongo_hembra.wav`), el render los usa en lugar del sonido sintético.
 
-## Validación (versión oficial, 119 BPM)
-
-| Robot | Peor caso | Uso del límite |
-|---|---|---|
-| H1-2 teclado | Mismo dedo repitiendo nota | 39 % |
-| G1 bongó | Codo | 14 % de la velocidad, 24 % del torque |
-| G1 pandero | Muñeca (sacudida) | 27 % de la velocidad, 5 % del torque |
-
-Varios parámetros físicos de `validar_cinematica.js` son **estimaciones**, por ejemplo la velocidad del dedo Inspire y la velocidad de impacto. Deben medirse en banco.
-
 ## Referencias
 
 - Melodía tradicional: [Flute Tunes – Los peces en el río](https://www.flutetunes.com/tunes.php?id=321)
