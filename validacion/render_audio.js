@@ -24,7 +24,11 @@ if (!file) throw new Error('Falta la ruta del JSON');
 const d = JSON.parse(fs.readFileSync(file, 'utf8'));
 const bpm = +(pos[1] || d.metadata.bpm);
 const k = d.metadata.bpm / bpm; // escala temporal
-const out = pos[2] || path.join(path.dirname(file), path.basename(file, '.json').replace(/_\d+(\.\d+)?bpm$/, '') + `_${bpm}bpm` + (SOLO ? '_' + SOLO.join('_') : '') + (SIN_ACORDES ? '_sin_acordes' : '') + (SONIDO === 'brasil' ? '_brasil' : ''));
+const nombre = path.basename(file, '.json').replace(/_\d+(\.\d+)?bpm$/, '') + `_${bpm}bpm` + (SOLO ? '_' + SOLO.join('_') : '') + (SIN_ACORDES ? '_sin_acordes' : '') + (SONIDO === 'brasil' ? '_brasil' : '');
+// Salida: <carpeta del JSON>/audio/<nombre>.wav y <carpeta del JSON>/midi/<nombre>.mid (o la ruta dada sin extension)
+const outWav = pos[2] ? pos[2] + '.wav' : path.join(path.dirname(file), 'audio', nombre + '.wav');
+const outMid = pos[2] ? pos[2] + '.mid' : path.join(path.dirname(file), 'midi', nombre + '.mid');
+for (const f of [outWav, outMid]) fs.mkdirSync(path.dirname(f), { recursive: true });
 const R = d.robots;
 const piano0 = R.unitree_h1_2_piano;
 const piano = usa('teclado') ? piano0 : {};
@@ -200,7 +204,7 @@ buf.write('RIFF', 0); buf.writeUInt32LE(36 + N * 4, 4); buf.write('WAVEfmt ', 8)
 buf.writeUInt16LE(1, 20); buf.writeUInt16LE(2, 22); buf.writeUInt32LE(SR, 24); buf.writeUInt32LE(SR * 4, 28); buf.writeUInt16LE(4, 32); buf.writeUInt16LE(16, 34);
 buf.write('data', 36); buf.writeUInt32LE(N * 4, 40);
 for (let i = 0; i < N; i++) { buf.writeInt16LE(Math.round(L[i] * norm * 32767), 44 + i * 4); buf.writeInt16LE(Math.round(Rch[i] * norm * 32767), 46 + i * 4); }
-fs.writeFileSync(out + '.wav', buf);
+fs.writeFileSync(outWav, buf);
 
 // ---------- MIDI General MIDI (formato 0) ----------
 const TPQ = 480, spb = 60 / bpm, tick = s => Math.round(s * k / spb * TPQ);
@@ -220,5 +224,5 @@ let last = 0; for (const [t, b] of evs) { trk.push(...vlq(Math.max(0, t - last))
 trk.push(0, 0xff, 0x2f, 0);
 const hdr = Buffer.from([0x4d, 0x54, 0x68, 0x64, 0, 0, 0, 6, 0, 0, 0, 1, TPQ >> 8, TPQ & 255, 0x4d, 0x54, 0x72, 0x6b,
   trk.length >>> 24, trk.length >> 16 & 255, trk.length >> 8 & 255, trk.length & 255]);
-fs.writeFileSync(out + '.mid', Buffer.concat([hdr, Buffer.from(trk)]));
-console.log(`OK -> ${out}.wav (${dur.toFixed(1)} s) y ${out}.mid @ ${bpm} BPM`);
+fs.writeFileSync(outMid, Buffer.concat([hdr, Buffer.from(trk)]));
+console.log(`OK -> ${outWav} (${dur.toFixed(1)} s) y ${outMid} @ ${bpm} BPM`);

@@ -9,18 +9,34 @@
 //   percusion=simple (OFICIAL, por defecto) -> bongo una negra por golpe con cada mano fija en un tambor; pandero solo sacudidas
 //                       con una mano. Se guarda en la carpeta principal.
 //   percusion=extendida -> bongo en martillo + pandero con golpes y sacudidas. Se guarda en la subcarpeta extendida/.
+//   registro=medio|grave  donde se fija la mano izquierda (no se desplaza en toda la cancion):
+//     medio (por defecto) -> B3-C4-D4-E4: toca el Mi4 de la misma octava de la melodia; bicordios Am = Do4+Mi4, Em = Si3+Mi4.
+//     grave               -> E3-F3-G3-A3: toca Mi3 (una octava abajo); bicordios Am = Mi3+La3, Em = Mi3+Sol3 (mas oscuro).
+//   izquierda=...  que hace la mano izquierda del H1-2:
+//     bajo    -> solo reemplaza las notas que la derecha no alcanza (Sol4 y Mi4 de la melodia) por Mi3.
+//     acordes -> lo anterior + un bicordio en cada compas (Am = Mi3+La3, Em = Mi3+Sol3).
+//     mixto   -> lo anterior pero el bicordio solo cuando cambia el acorde (por defecto).
+//     melodia -> comportamiento antiguo (Sol4/Mi4 en la izquierda); no recomendado.
+//   La version oficial se guarda en oficial/, la extendida en extendida/.
 const fs = require('fs');
 const path = require('path');
 
-const opt = { bpm: 119, tono: 'Am', vueltas: 3, blancas: 1, percusion: 'simple', piano: '', salida: '' }; // version oficial: blancas=1 + percusion simple + piano simple
+const opt = { bpm: 119, tono: 'Am', vueltas: 3, blancas: 1, percusion: 'simple', piano: '', izquierda: 'mixto', registro: 'medio', salida: '' }; // version oficial: blancas=1 + percusion simple + piano simple
 for (const a of process.argv.slice(2)) { const [k, v] = a.split('='); if (!(k in opt)) throw new Error('Opcion desconocida: ' + k); opt[k] = isNaN(+v) ? v : +v; }
 if (opt.percusion === 'completa') opt.percusion = 'extendida';
 if (!opt.piano) opt.piano = opt.percusion === 'extendida' ? 'original' : 'simple'; // la extendida conserva la melodia original
 if (!['simple', 'original'].includes(opt.piano)) throw new Error('piano debe ser simple u original');
 if (!['simple', 'extendida'].includes(opt.percusion)) throw new Error('percusion debe ser simple o extendida');
+if (!['bajo', 'acordes', 'mixto', 'melodia'].includes(opt.izquierda)) throw new Error('izquierda debe ser bajo, acordes, mixto o melodia');
 const BPM = opt.bpm, SPB = 60 / BPM, VUELTAS = opt.vueltas;
 if (opt.tono !== 'Am') opt.blancas = 0; // blancas solo aplica a La menor
-const DIR = path.join(__dirname, '..', opt.percusion === 'extendida' ? 'extendida' : '');
+if (!opt.blancas) opt.izquierda = 'melodia'; // la mano izquierda nueva esta pensada para la version de teclas blancas
+if (!['medio', 'grave'].includes(opt.registro)) throw new Error('registro debe ser medio o grave');
+// Posicion fija de la mano izquierda (menique -> indice, de grave a agudo), nota que reemplaza Sol4/Mi4 y bicordios
+const IZQ = opt.registro === 'grave'
+  ? { teclas: ['E3', 'F3', 'G3', 'A3'], sust: 'E3', bicordio: { Am: ['E3', 'A3'], E7: ['E3', 'G3'] }, txt: 'Am = Mi3+La3, Em = Mi3+Sol3' }
+  : { teclas: ['B3', 'C4', 'D4', 'E4'], sust: 'E4', bicordio: { Am: ['C4', 'E4'], E7: ['B3', 'E4'] }, txt: 'Am = Do4+Mi4, Em = Si3+Mi4' };
+const DIR = path.join(__dirname, '..', opt.percusion === 'extendida' ? 'extendida' : 'oficial');
 const OUT = opt.salida || path.join(DIR, `${opt.tono}${opt.blancas ? '_blancas' : ''}_${opt.percusion}_${BPM}bpm.json`);
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 
@@ -64,11 +80,16 @@ const midiOf = n => { const m = /^([A-G])(#|b)?(\d)$/.exec(n); return 12 * (+m[3
 const nameOf = m => NOMBRES[m % 12] + (Math.floor(m / 12) - 1);
 const TONOS = {
   Am: { tr: 0, nombre: 'La menor',
-    dedos: { A4: ['RIGHT', 'INDEX'], B4: ['RIGHT', 'MIDDLE'], C5: ['RIGHT', 'RING'], D5: ['RIGHT', 'PINKY'], 'G#4': ['LEFT', 'INDEX'], G4: ['LEFT', 'INDEX'], E4: ['LEFT', 'MIDDLE'] } },
+    dedos: { A4: ['RIGHT', 'INDEX'], B4: ['RIGHT', 'MIDDLE'], C5: ['RIGHT', 'RING'], D5: ['RIGHT', 'PINKY'], 'G#4': ['LEFT', 'INDEX'], G4: ['LEFT', 'INDEX'], E4: ['LEFT', 'MIDDLE'],
+ } },
   Gm: { tr: -2, nombre: 'Sol menor (como la grabacion)',
     dedos: { G4: ['RIGHT', 'INDEX'], A4: ['RIGHT', 'MIDDLE'], 'A#4': ['RIGHT', 'RING'], C5: ['RIGHT', 'PINKY'], 'F#4': ['LEFT', 'INDEX'], D4: ['LEFT', 'MIDDLE'] } },
 };
 const TONO = TONOS[opt.tono]; if (!TONO) throw new Error('tono debe ser Am o Gm');
+if (opt.izquierda !== 'melodia') { // la izquierda deja de tocar Sol4/Mi4 de la melodia y queda fija en su posicion
+  delete TONO.dedos['G#4']; delete TONO.dedos.G4; delete TONO.dedos.E4;
+  IZQ.teclas.forEach((n, i) => { TONO.dedos[n] = ['LEFT', ['PINKY', 'RING', 'MIDDLE', 'INDEX'][i]]; });
+}
 const tr = n => nameOf(midiOf(opt.blancas && n === 'G#4' ? 'G4' : n) + TONO.tr);
 const NEGRA = n => [1, 3, 6, 8, 10].includes(midiOf(n) % 12);
 
@@ -101,14 +122,24 @@ function simplificarMelodia(lista) {
 function melodia(lista0, base, vel) {
   const lista = opt.piano === 'simple' ? simplificarMelodia(lista0) : lista0;
   for (const [b, n0, d] of lista) {
-    const n = tr(n0), [hand, finger] = TONO.dedos[n];
+    let n = tr(n0);
+    if (opt.izquierda !== 'melodia' && (n === 'G4' || n === 'E4')) n = IZQ.sust; // la derecha no alcanza: Mi en la izquierda
+    const [hand, finger] = TONO.dedos[n];
     (hand === 'RIGHT' ? right : left).push({ time_s: T(base + b), note: n, duration_s: r3(d * SPB), finger,
-      black_key: NEGRA(n), velocity: vel });
+      black_key: NEGRA(n), velocity: vel, role: 'melodia' });
   }
 }
+// Bicordios de la mano izquierda, siempre dentro de su posicion fija (ver IZQ)
+const BICORDIO = IZQ.bicordio;
+let acordePrevio = null;
 function armonia(lista, base) {
   lista.forEach((c, i) => {
     const b = base + 2 * i, a = ACORDE[c], ct = c === 'Am' ? (TONO.tr ? 'Gm' : 'Am') : (TONO.tr ? 'D7' : opt.blancas ? 'Em7' : 'E7');
+    if (opt.izquierda === 'acordes' || (opt.izquierda === 'mixto' && c !== acordePrevio)) {
+      for (const n of BICORDIO[c]) left.push({ time_s: T(b), note: n, duration_s: r3(2 * SPB * 0.9), finger: TONO.dedos[n][1],
+        black_key: false, velocity: 0.55, role: 'acompanamiento', chord: ct });
+    }
+    acordePrevio = c;
     chords.push({ time_s: T(b), chord: ct, notes: [tr(a.bajo)], duration_s: r3(2 * SPB) });
     chords.push({ time_s: T(b + .5), chord: ct, notes: a.notas.map(tr), duration_s: r3(SPB) });
     chords.push({ time_s: T(b + 1.5), chord: ct, notes: a.notas.map(tr), duration_s: r3(.5 * SPB) });
@@ -192,6 +223,23 @@ function anotarGolpes(list, esGolpe, vDe) {
 function anotarSacudidas(list) {
   for (const e of list) if (e.action === 'SACUDIDA') { e.shake_start_s = r3(e.time_s - MOV.sacudida_s / 2); e.shake_amplitude_rad = MOV.sacudida_rad; }
 }
+// Mano izquierda: si la misma tecla se repite a menos de 1 negra, se funde con la anterior (limite del dedo)
+{
+  left.sort((a, b) => a.time_s - b.time_s || (a.role === 'melodia' ? -1 : 1));
+  const res = [];
+  for (const n of left) {
+    const u = [...res].reverse().find(m => m.note === n.note);
+    if (u && n.time_s - u.time_s < SPB - 1e-6) { u.duration_s = r3(Math.max(u.time_s + u.duration_s, n.time_s + n.duration_s) - u.time_s); if (n.role === 'melodia') u.role = 'melodia'; }
+    else res.push(n);
+  }
+  // Una tecla no puede volver a tocarse mientras sigue apretada: si la siguiente nota en la misma tecla
+  // (p. ej. Mi4 de la melodia despues de un bicordio con Mi4) llega antes de soltarla, se acorta la anterior.
+  for (let i = 0; i < res.length; i++) {
+    const sig = res.slice(i + 1).find(m => m.note === res[i].note);
+    if (sig && res[i].time_s + res[i].duration_s > sig.time_s - 0.15) res[i].duration_s = r3((sig.time_s - res[i].time_s) * 0.8);
+  }
+  left.length = 0; left.push(...res);
+}
 anotarDedos(right); anotarDedos(left);
 anotarGolpes(bongo, () => true, e => MOV.v_impacto_max * e.velocity);
 anotarGolpes(pand, e => e.action === 'GOLPE_PARCHE', () => 0.75 * MOV.v_impacto_max);
@@ -212,6 +260,12 @@ const ESPEC = {
     postura: 'Ambos brazos FIJOS durante toda la cancion (0 rad/s); cada dedo queda sobre su tecla. Solo se mueven los dedos Inspire.',
     mapa_dedos: Object.fromEntries(Object.entries(TONO.dedos).filter(([n]) => [...right, ...left].some(x => x.note === n)).map(([n, [h, f]]) => [n, `${h}-${f}`])),
     accion_nota: `El dedo espera ${MOV.reposo_mm} mm sobre la tecla, baja ${MOV.reposo_mm + MOV.fondo_mm} mm hasta el fondo (~${MOV.t_dedo_s * 1000} ms), sostiene y sube en release_start_s. Pulgar sin uso.`,
+    mano_izquierda: {
+      bajo: 'Fija sobre ' + IZQ.teclas.join('-') + ' (menique-anular-medio-indice). Solo toca ' + IZQ.sust + ' en lugar de las notas de la melodia que la derecha no alcanza (Sol4 y Mi4).',
+      acordes: 'Fija sobre ' + IZQ.teclas.join('-') + '. Toca ' + IZQ.sust + ' en lugar de Sol4/Mi4 de la melodia y un bicordio al inicio de cada compas: ' + IZQ.txt + '.',
+      mixto: 'Fija sobre ' + IZQ.teclas.join('-') + '. Toca ' + IZQ.sust + ' en lugar de Sol4/Mi4 de la melodia y un bicordio solo cuando cambia el acorde: ' + IZQ.txt + '.',
+      melodia: 'Toca Sol4 y Mi4 de la melodia (version antigua).',
+    }[opt.izquierda] + ' Campo role de cada nota: melodia o acompanamiento. La mano no se desplaza en toda la cancion.',
     melodia: opt.piano === 'simple' ? 'SIMPLIFICADA: sin semicorcheas y sin repeticiones rapidas; un mismo dedo toca como maximo 1 vez por negra (' + r3(SPB) + ' s), dedos distintos como maximo 1 nota por corchea.' : 'ORIGINAL: incluye anacrusas en semicorcheas y notas repetidas en corcheas con el mismo dedo.',
     campos: 'time_s (tecla al fondo), note, duration_s (cuanto suena), finger, velocity (0-1, opcional segun teclado), press_start_s, release_start_s.',
   },
@@ -253,7 +307,7 @@ const d = {
   metadata: {
     song: 'Los Peces en el Rio (' + (SIMPLE ? 'version OFICIAL, percusion simple' : 'version extendida, percusion completa') + ')', bpm: BPM, time_signature: '2/4', key: TONO.nombre + (opt.blancas ? ' natural (solo teclas blancas)' : ''),
     total_duration_s: T(FIN + 2),
-    notes: 'Piano ' + (opt.piano === 'simple' ? 'SIMPLIFICADO (sin semicorcheas ni repeticiones rapidas). ' : 'ORIGINAL. ') + 'Estructura de la grabacion de referencia: [interludio 20 negras + estrofa 32 + estribillo 32] x ' + VUELTAS + '. ' +
+    notes: 'Piano ' + (opt.piano === 'simple' ? 'SIMPLIFICADO (sin semicorcheas ni repeticiones rapidas). ' : 'ORIGINAL. ') + 'Mano izquierda: ' + opt.izquierda + '. ' + 'Estructura de la grabacion de referencia: [interludio 20 negras + estrofa 32 + estribillo 32] x ' + VUELTAS + '. ' +
       'H1-2 toca la melodia con digitacion fija (cada dedo una tecla, sin mover los brazos): ' +
       Object.entries(TONO.dedos).map(([n, [h, f]]) => `${n}=${h === 'RIGHT' ? 'D' : 'I'}-${f}`).join(', ') + '. ' +
       'La armonia la reproduce la PC. ' + (SIMPLE

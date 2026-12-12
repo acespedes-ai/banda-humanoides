@@ -5,7 +5,7 @@
     "time_signature": "2/4",
     "key": "La menor natural (solo teclas blancas)",
     "total_duration_s": 127.0588,
-    "notes": "Piano ORIGINAL. Estructura de la grabacion de referencia: [interludio 20 negras + estrofa 32 + estribillo 32] x 3. H1-2 toca la melodia con digitacion fija (cada dedo una tecla, sin mover los brazos): A4=D-INDEX, B4=D-MIDDLE, C5=D-RING, D5=D-PINKY, G#4=I-INDEX, G4=I-INDEX, E4=I-MIDDLE. La armonia la reproduce la PC. Percusion EXTENDIDA: bongo en martillo; pandero con golpes y sacudidas, mas denso en los estribillos.",
+    "notes": "Piano ORIGINAL. Mano izquierda: mixto. Estructura de la grabacion de referencia: [interludio 20 negras + estrofa 32 + estribillo 32] x 3. H1-2 toca la melodia con digitacion fija (cada dedo una tecla, sin mover los brazos): A4=D-INDEX, B4=D-MIDDLE, C5=D-RING, D5=D-PINKY, B3=I-PINKY, C4=I-RING, D4=I-MIDDLE, E4=I-INDEX. La armonia la reproduce la PC. Percusion EXTENDIDA: bongo en martillo; pandero con golpes y sacudidas, mas denso en los estribillos.",
     "referencias": [
       "https://www.flutetunes.com/tunes.php?id=321",
       "Los Peces En El Rio, Villancico Animado - Mundo Canticuentos.mp3"
@@ -76,10 +76,12 @@
         "B4": "RIGHT-MIDDLE",
         "C5": "RIGHT-RING",
         "D5": "RIGHT-PINKY",
-        "G4": "LEFT-INDEX",
-        "E4": "LEFT-MIDDLE"
+        "B3": "LEFT-PINKY",
+        "C4": "LEFT-RING",
+        "E4": "LEFT-INDEX"
       },
       "accion_nota": "El dedo espera 6 mm sobre la tecla, baja 16 mm hasta el fondo (~78 ms), sostiene y sube en release_start_s. Pulgar sin uso.",
+      "mano_izquierda": "Fija sobre B3-C4-D4-E4. Toca E4 en lugar de Sol4/Mi4 de la melodia y un bicordio solo cuando cambia el acorde: Am = Do4+Mi4, Em = Si3+Mi4. Campo role de cada nota: melodia o acompanamiento. La mano no se desplaza en toda la cancion.",
       "melodia": "ORIGINAL: incluye anacrusas en semicorcheas y notas repetidas en corcheas con el mismo dedo.",
       "campos": "time_s (tecla al fondo), note, duration_s (cuanto suena), finger, velocity (0-1, opcional segun teclado), press_start_s, release_start_s."
     },
@@ -117,6 +119,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 1.939,
           "release_start_s": 2.365
         },
@@ -127,6 +130,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 2.443,
           "release_start_s": 2.617
         },
@@ -137,6 +141,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 2.695,
           "release_start_s": 2.869
         },
@@ -147,6 +152,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 2.947,
           "release_start_s": 3.373
         },
@@ -157,6 +163,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 3.451,
           "release_start_s": 3.625
         },
@@ -167,6 +174,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 3.704,
           "release_start_s": 3.877
         },
@@ -177,6 +185,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 3.956,
           "release_start_s": 4.13
         },
@@ -187,6 +196,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 4.208,
           "release_start_s": 4.382
         },
@@ -197,6 +207,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 4.46,
           "release_start_s": 4.634
         },
@@ -207,6 +218,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 4.712,
           "release_start_s": 4.886
         },
@@ -217,6 +229,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 4.964,
           "release_start_s": 5.39
         },
@@ -227,6 +240,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 5.72,
           "release_start_s": 5.838
         },
@@ -237,6 +251,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 5.846,
           "release_start_s": 5.964
         },
@@ -247,6 +262,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 5.972,
           "release_start_s": 6.146
         },
@@ -257,6 +273,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 6.224,
           "release_start_s": 6.399
         },
@@ -267,6 +284,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 6.477,
           "release_start_s": 6.651
         },
@@ -277,6 +295,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 6.729,
           "release_start_s": 6.903
         },
@@ -287,6 +306,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 6.981,
           "release_start_s": 7.407
         },
@@ -297,6 +317,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 7.485,
           "release_start_s": 7.659
         },
@@ -307,6 +328,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 7.737,
           "release_start_s": 7.911
         },
@@ -317,6 +339,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 8.241,
           "release_start_s": 8.415
         },
@@ -327,6 +350,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 8.493,
           "release_start_s": 8.667
         },
@@ -337,6 +361,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 8.745,
           "release_start_s": 8.919
         },
@@ -347,6 +372,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 8.998,
           "release_start_s": 9.424
         },
@@ -357,6 +383,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 10.006,
           "release_start_s": 10.432
         },
@@ -367,6 +394,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 10.51,
           "release_start_s": 10.684
         },
@@ -377,6 +405,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 10.762,
           "release_start_s": 10.936
         },
@@ -387,6 +416,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 11.014,
           "release_start_s": 11.44
         },
@@ -397,6 +427,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 11.519,
           "release_start_s": 11.693
         },
@@ -407,6 +438,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 11.771,
           "release_start_s": 11.945
         },
@@ -417,6 +449,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 12.023,
           "release_start_s": 12.197
         },
@@ -427,6 +460,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 12.275,
           "release_start_s": 12.449
         },
@@ -437,6 +471,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 12.527,
           "release_start_s": 12.701
         },
@@ -447,6 +482,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 14.04,
           "release_start_s": 14.466
         },
@@ -457,6 +493,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 14.544,
           "release_start_s": 14.718
         },
@@ -467,6 +504,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 14.796,
           "release_start_s": 14.97
         },
@@ -477,6 +515,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 15.048,
           "release_start_s": 15.474
         },
@@ -487,6 +526,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 15.552,
           "release_start_s": 15.726
         },
@@ -497,6 +537,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 15.804,
           "release_start_s": 15.978
         },
@@ -507,6 +548,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 16.056,
           "release_start_s": 16.23
         },
@@ -517,6 +559,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 16.309,
           "release_start_s": 16.483
         },
@@ -527,6 +570,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 16.561,
           "release_start_s": 16.735
         },
@@ -537,6 +581,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 16.813,
           "release_start_s": 16.987
         },
@@ -547,6 +592,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 17.065,
           "release_start_s": 17.491
         },
@@ -557,6 +603,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 18.073,
           "release_start_s": 18.499
         },
@@ -567,6 +614,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 18.578,
           "release_start_s": 18.752
         },
@@ -577,6 +625,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 18.83,
           "release_start_s": 19.004
         },
@@ -587,6 +636,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 19.082,
           "release_start_s": 19.508
         },
@@ -597,6 +647,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 19.586,
           "release_start_s": 19.76
         },
@@ -607,6 +658,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 19.838,
           "release_start_s": 20.012
         },
@@ -617,6 +669,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 20.09,
           "release_start_s": 20.264
         },
@@ -627,6 +680,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 20.342,
           "release_start_s": 20.516
         },
@@ -637,6 +691,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 20.594,
           "release_start_s": 20.768
         },
@@ -647,6 +702,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 22.107,
           "release_start_s": 22.533
         },
@@ -657,6 +713,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 22.611,
           "release_start_s": 22.785
         },
@@ -667,6 +724,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 22.863,
           "release_start_s": 23.037
         },
@@ -677,6 +735,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 23.115,
           "release_start_s": 23.541
         },
@@ -687,6 +746,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 23.62,
           "release_start_s": 23.794
         },
@@ -697,6 +757,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 23.872,
           "release_start_s": 24.046
         },
@@ -707,6 +768,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 24.124,
           "release_start_s": 24.298
         },
@@ -717,6 +779,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 24.376,
           "release_start_s": 24.55
         },
@@ -727,6 +790,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 24.628,
           "release_start_s": 24.802
         },
@@ -737,6 +801,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 24.88,
           "release_start_s": 25.054
         },
@@ -747,6 +812,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 25.132,
           "release_start_s": 25.558
         },
@@ -757,6 +823,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 25.888,
           "release_start_s": 26.006
         },
@@ -767,6 +834,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 26.014,
           "release_start_s": 26.132
         },
@@ -777,6 +845,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 26.14,
           "release_start_s": 26.314
         },
@@ -787,6 +856,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 26.393,
           "release_start_s": 26.567
         },
@@ -797,6 +867,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 26.645,
           "release_start_s": 26.819
         },
@@ -807,6 +878,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 26.897,
           "release_start_s": 27.071
         },
@@ -817,6 +889,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 27.149,
           "release_start_s": 27.575
         },
@@ -827,6 +900,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 27.653,
           "release_start_s": 27.827
         },
@@ -837,6 +911,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 27.905,
           "release_start_s": 28.079
         },
@@ -847,6 +922,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 28.157,
           "release_start_s": 28.331
         },
@@ -857,6 +933,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 28.409,
           "release_start_s": 28.583
         },
@@ -867,6 +944,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 28.662,
           "release_start_s": 28.835
         },
@@ -877,6 +955,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 28.914,
           "release_start_s": 29.088
         },
@@ -887,6 +966,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 29.166,
           "release_start_s": 29.34
         },
@@ -897,6 +977,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 29.418,
           "release_start_s": 29.592
         },
@@ -907,6 +988,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 29.922,
           "release_start_s": 30.04
         },
@@ -917,6 +999,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 30.048,
           "release_start_s": 30.166
         },
@@ -927,6 +1010,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 30.174,
           "release_start_s": 30.348
         },
@@ -937,6 +1021,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 30.426,
           "release_start_s": 30.6
         },
@@ -947,6 +1032,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 30.678,
           "release_start_s": 30.852
         },
@@ -957,6 +1043,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 30.93,
           "release_start_s": 31.104
         },
@@ -967,6 +1054,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 31.183,
           "release_start_s": 31.608
         },
@@ -977,6 +1065,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 31.687,
           "release_start_s": 31.861
         },
@@ -987,6 +1076,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 31.939,
           "release_start_s": 32.113
         },
@@ -997,6 +1087,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 32.443,
           "release_start_s": 32.617
         },
@@ -1007,6 +1098,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 32.695,
           "release_start_s": 32.869
         },
@@ -1017,6 +1109,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 32.947,
           "release_start_s": 33.121
         },
@@ -1027,6 +1120,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 33.199,
           "release_start_s": 33.373
         },
@@ -1037,6 +1131,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 33.451,
           "release_start_s": 33.625
         },
@@ -1047,6 +1142,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 34.208,
           "release_start_s": 34.634
         },
@@ -1057,6 +1153,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 34.712,
           "release_start_s": 34.886
         },
@@ -1067,6 +1164,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 34.964,
           "release_start_s": 35.138
         },
@@ -1077,6 +1175,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 35.216,
           "release_start_s": 35.642
         },
@@ -1087,6 +1186,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 35.72,
           "release_start_s": 35.894
         },
@@ -1097,6 +1197,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 35.972,
           "release_start_s": 36.146
         },
@@ -1107,6 +1208,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 36.224,
           "release_start_s": 36.398
         },
@@ -1117,6 +1219,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 36.477,
           "release_start_s": 36.651
         },
@@ -1127,6 +1230,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 36.729,
           "release_start_s": 36.903
         },
@@ -1137,6 +1241,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 36.981,
           "release_start_s": 37.155
         },
@@ -1147,6 +1252,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 37.233,
           "release_start_s": 37.659
         },
@@ -1157,6 +1263,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 37.989,
           "release_start_s": 38.107
         },
@@ -1167,6 +1274,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 38.115,
           "release_start_s": 38.233
         },
@@ -1177,6 +1285,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 38.241,
           "release_start_s": 38.415
         },
@@ -1187,6 +1296,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 38.493,
           "release_start_s": 38.667
         },
@@ -1197,6 +1307,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 38.745,
           "release_start_s": 38.919
         },
@@ -1207,6 +1318,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 38.998,
           "release_start_s": 39.172
         },
@@ -1217,6 +1329,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 39.25,
           "release_start_s": 39.676
         },
@@ -1227,6 +1340,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 39.754,
           "release_start_s": 39.928
         },
@@ -1237,6 +1351,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 40.006,
           "release_start_s": 40.18
         },
@@ -1247,6 +1362,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 40.51,
           "release_start_s": 40.684
         },
@@ -1257,6 +1373,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 40.762,
           "release_start_s": 40.936
         },
@@ -1267,6 +1384,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 41.014,
           "release_start_s": 41.188
         },
@@ -1277,6 +1395,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 41.266,
           "release_start_s": 41.692
         },
@@ -1287,6 +1406,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 44.292,
           "release_start_s": 44.718
         },
@@ -1297,6 +1417,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 44.796,
           "release_start_s": 44.97
         },
@@ -1307,6 +1428,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 45.048,
           "release_start_s": 45.222
         },
@@ -1317,6 +1439,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 45.3,
           "release_start_s": 45.726
         },
@@ -1327,6 +1450,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 45.804,
           "release_start_s": 45.978
         },
@@ -1337,6 +1461,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 46.056,
           "release_start_s": 46.23
         },
@@ -1347,6 +1472,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 46.309,
           "release_start_s": 46.483
         },
@@ -1357,6 +1483,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 46.561,
           "release_start_s": 46.735
         },
@@ -1367,6 +1494,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 46.813,
           "release_start_s": 46.987
         },
@@ -1377,6 +1505,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 47.065,
           "release_start_s": 47.239
         },
@@ -1387,6 +1516,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 47.317,
           "release_start_s": 47.743
         },
@@ -1397,6 +1527,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 48.073,
           "release_start_s": 48.191
         },
@@ -1407,6 +1538,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 48.199,
           "release_start_s": 48.317
         },
@@ -1417,6 +1549,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 48.325,
           "release_start_s": 48.499
         },
@@ -1427,6 +1560,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 48.578,
           "release_start_s": 48.752
         },
@@ -1437,6 +1571,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 48.83,
           "release_start_s": 49.004
         },
@@ -1447,6 +1582,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 49.082,
           "release_start_s": 49.256
         },
@@ -1457,6 +1593,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 49.334,
           "release_start_s": 49.76
         },
@@ -1467,6 +1604,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 49.838,
           "release_start_s": 50.012
         },
@@ -1477,6 +1615,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 50.09,
           "release_start_s": 50.264
         },
@@ -1487,6 +1626,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 50.594,
           "release_start_s": 50.768
         },
@@ -1497,6 +1637,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 50.846,
           "release_start_s": 51.02
         },
@@ -1507,6 +1648,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 51.098,
           "release_start_s": 51.272
         },
@@ -1517,6 +1659,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 51.351,
           "release_start_s": 51.777
         },
@@ -1527,6 +1670,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 52.359,
           "release_start_s": 52.785
         },
@@ -1537,6 +1681,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 52.863,
           "release_start_s": 53.037
         },
@@ -1547,6 +1692,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 53.115,
           "release_start_s": 53.289
         },
@@ -1557,6 +1703,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 53.367,
           "release_start_s": 53.793
         },
@@ -1567,6 +1714,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 53.872,
           "release_start_s": 54.046
         },
@@ -1577,6 +1725,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 54.124,
           "release_start_s": 54.298
         },
@@ -1587,6 +1736,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 54.376,
           "release_start_s": 54.55
         },
@@ -1597,6 +1747,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 54.628,
           "release_start_s": 54.802
         },
@@ -1607,6 +1758,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 54.88,
           "release_start_s": 55.054
         },
@@ -1617,6 +1769,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 56.393,
           "release_start_s": 56.819
         },
@@ -1627,6 +1780,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 56.897,
           "release_start_s": 57.071
         },
@@ -1637,6 +1791,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 57.149,
           "release_start_s": 57.323
         },
@@ -1647,6 +1802,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 57.401,
           "release_start_s": 57.827
         },
@@ -1657,6 +1813,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 57.905,
           "release_start_s": 58.079
         },
@@ -1667,6 +1824,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 58.157,
           "release_start_s": 58.331
         },
@@ -1677,6 +1835,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 58.409,
           "release_start_s": 58.583
         },
@@ -1687,6 +1846,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 58.661,
           "release_start_s": 58.835
         },
@@ -1697,6 +1857,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 58.914,
           "release_start_s": 59.088
         },
@@ -1707,6 +1868,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 59.166,
           "release_start_s": 59.34
         },
@@ -1717,6 +1879,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 59.418,
           "release_start_s": 59.844
         },
@@ -1727,6 +1890,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 60.426,
           "release_start_s": 60.852
         },
@@ -1737,6 +1901,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 60.93,
           "release_start_s": 61.104
         },
@@ -1747,6 +1912,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 61.182,
           "release_start_s": 61.356
         },
@@ -1757,6 +1923,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 61.435,
           "release_start_s": 61.861
         },
@@ -1767,6 +1934,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 61.939,
           "release_start_s": 62.113
         },
@@ -1777,6 +1945,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 62.191,
           "release_start_s": 62.365
         },
@@ -1787,6 +1956,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 62.443,
           "release_start_s": 62.617
         },
@@ -1797,6 +1967,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 62.695,
           "release_start_s": 62.869
         },
@@ -1807,6 +1978,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 62.947,
           "release_start_s": 63.121
         },
@@ -1817,6 +1989,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 64.46,
           "release_start_s": 64.886
         },
@@ -1827,6 +2000,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 64.964,
           "release_start_s": 65.138
         },
@@ -1837,6 +2011,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 65.216,
           "release_start_s": 65.39
         },
@@ -1847,6 +2022,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 65.468,
           "release_start_s": 65.894
         },
@@ -1857,6 +2033,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 65.972,
           "release_start_s": 66.146
         },
@@ -1867,6 +2044,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 66.224,
           "release_start_s": 66.398
         },
@@ -1877,6 +2055,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 66.477,
           "release_start_s": 66.651
         },
@@ -1887,6 +2066,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 66.729,
           "release_start_s": 66.903
         },
@@ -1897,6 +2077,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 66.981,
           "release_start_s": 67.155
         },
@@ -1907,6 +2088,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 67.233,
           "release_start_s": 67.407
         },
@@ -1917,6 +2099,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 67.485,
           "release_start_s": 67.911
         },
@@ -1927,6 +2110,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 68.241,
           "release_start_s": 68.359
         },
@@ -1937,6 +2121,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 68.367,
           "release_start_s": 68.485
         },
@@ -1947,6 +2132,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 68.493,
           "release_start_s": 68.667
         },
@@ -1957,6 +2143,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 68.745,
           "release_start_s": 68.919
         },
@@ -1967,6 +2154,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 68.998,
           "release_start_s": 69.172
         },
@@ -1977,6 +2165,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 69.25,
           "release_start_s": 69.424
         },
@@ -1987,6 +2176,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 69.502,
           "release_start_s": 69.928
         },
@@ -1997,6 +2187,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 70.006,
           "release_start_s": 70.18
         },
@@ -2007,6 +2198,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 70.258,
           "release_start_s": 70.432
         },
@@ -2017,6 +2209,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 70.51,
           "release_start_s": 70.684
         },
@@ -2027,6 +2220,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 70.762,
           "release_start_s": 70.936
         },
@@ -2037,6 +2231,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 71.014,
           "release_start_s": 71.188
         },
@@ -2047,6 +2242,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 71.266,
           "release_start_s": 71.441
         },
@@ -2057,6 +2253,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 71.519,
           "release_start_s": 71.693
         },
@@ -2067,6 +2264,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 71.771,
           "release_start_s": 71.945
         },
@@ -2077,6 +2275,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 72.275,
           "release_start_s": 72.393
         },
@@ -2087,6 +2286,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 72.401,
           "release_start_s": 72.519
         },
@@ -2097,6 +2297,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 72.527,
           "release_start_s": 72.701
         },
@@ -2107,6 +2308,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 72.779,
           "release_start_s": 72.953
         },
@@ -2117,6 +2319,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 73.031,
           "release_start_s": 73.205
         },
@@ -2127,6 +2330,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 73.283,
           "release_start_s": 73.457
         },
@@ -2137,6 +2341,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 73.535,
           "release_start_s": 73.961
         },
@@ -2147,6 +2352,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 74.04,
           "release_start_s": 74.214
         },
@@ -2157,6 +2363,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 74.292,
           "release_start_s": 74.466
         },
@@ -2167,6 +2374,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 74.796,
           "release_start_s": 74.97
         },
@@ -2177,6 +2385,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 75.048,
           "release_start_s": 75.222
         },
@@ -2187,6 +2396,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 75.3,
           "release_start_s": 75.474
         },
@@ -2197,6 +2407,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 75.552,
           "release_start_s": 75.726
         },
@@ -2207,6 +2418,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 75.804,
           "release_start_s": 75.978
         },
@@ -2217,6 +2429,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 76.561,
           "release_start_s": 76.987
         },
@@ -2227,6 +2440,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 77.065,
           "release_start_s": 77.239
         },
@@ -2237,6 +2451,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 77.317,
           "release_start_s": 77.491
         },
@@ -2247,6 +2462,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 77.569,
           "release_start_s": 77.995
         },
@@ -2257,6 +2473,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 78.073,
           "release_start_s": 78.247
         },
@@ -2267,6 +2484,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 78.325,
           "release_start_s": 78.499
         },
@@ -2277,6 +2495,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 78.578,
           "release_start_s": 78.752
         },
@@ -2287,6 +2506,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 78.83,
           "release_start_s": 79.004
         },
@@ -2297,6 +2517,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 79.082,
           "release_start_s": 79.256
         },
@@ -2307,6 +2528,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 79.334,
           "release_start_s": 79.508
         },
@@ -2317,6 +2539,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 79.586,
           "release_start_s": 80.012
         },
@@ -2327,6 +2550,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 80.342,
           "release_start_s": 80.46
         },
@@ -2337,6 +2561,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 80.468,
           "release_start_s": 80.586
         },
@@ -2347,6 +2572,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 80.594,
           "release_start_s": 80.768
         },
@@ -2357,6 +2583,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 80.846,
           "release_start_s": 81.02
         },
@@ -2367,6 +2594,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 81.099,
           "release_start_s": 81.273
         },
@@ -2377,6 +2605,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 81.351,
           "release_start_s": 81.525
         },
@@ -2387,6 +2616,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 81.603,
           "release_start_s": 82.029
         },
@@ -2397,6 +2627,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 82.107,
           "release_start_s": 82.281
         },
@@ -2407,6 +2638,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 82.359,
           "release_start_s": 82.533
         },
@@ -2417,6 +2649,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 82.863,
           "release_start_s": 83.037
         },
@@ -2427,6 +2660,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 83.115,
           "release_start_s": 83.289
         },
@@ -2437,6 +2671,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 83.367,
           "release_start_s": 83.541
         },
@@ -2447,6 +2682,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 83.62,
           "release_start_s": 84.046
         },
@@ -2457,6 +2693,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 86.645,
           "release_start_s": 87.071
         },
@@ -2467,6 +2704,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 87.149,
           "release_start_s": 87.323
         },
@@ -2477,6 +2715,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 87.401,
           "release_start_s": 87.575
         },
@@ -2487,6 +2726,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 87.653,
           "release_start_s": 88.079
         },
@@ -2497,6 +2737,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 88.157,
           "release_start_s": 88.331
         },
@@ -2507,6 +2748,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 88.409,
           "release_start_s": 88.583
         },
@@ -2517,6 +2759,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 88.662,
           "release_start_s": 88.836
         },
@@ -2527,6 +2770,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 88.914,
           "release_start_s": 89.088
         },
@@ -2537,6 +2781,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 89.166,
           "release_start_s": 89.34
         },
@@ -2547,6 +2792,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 89.418,
           "release_start_s": 89.592
         },
@@ -2557,6 +2803,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 89.67,
           "release_start_s": 90.096
         },
@@ -2567,6 +2814,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 90.426,
           "release_start_s": 90.544
         },
@@ -2577,6 +2825,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 90.552,
           "release_start_s": 90.67
         },
@@ -2587,6 +2836,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 90.678,
           "release_start_s": 90.852
         },
@@ -2597,6 +2847,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 90.93,
           "release_start_s": 91.104
         },
@@ -2607,6 +2858,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 91.182,
           "release_start_s": 91.356
         },
@@ -2617,6 +2869,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 91.435,
           "release_start_s": 91.609
         },
@@ -2627,6 +2880,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 91.687,
           "release_start_s": 92.113
         },
@@ -2637,6 +2891,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 92.191,
           "release_start_s": 92.365
         },
@@ -2647,6 +2902,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 92.443,
           "release_start_s": 92.617
         },
@@ -2657,6 +2913,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 92.947,
           "release_start_s": 93.121
         },
@@ -2667,6 +2924,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 93.199,
           "release_start_s": 93.373
         },
@@ -2677,6 +2935,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 93.451,
           "release_start_s": 93.625
         },
@@ -2687,6 +2946,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 93.703,
           "release_start_s": 94.129
         },
@@ -2697,6 +2957,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 94.712,
           "release_start_s": 95.138
         },
@@ -2707,6 +2968,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 95.216,
           "release_start_s": 95.39
         },
@@ -2717,6 +2979,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 95.468,
           "release_start_s": 95.642
         },
@@ -2727,6 +2990,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 95.72,
           "release_start_s": 96.146
         },
@@ -2737,6 +3001,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 96.224,
           "release_start_s": 96.398
         },
@@ -2747,6 +3012,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 96.477,
           "release_start_s": 96.651
         },
@@ -2757,6 +3023,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 96.729,
           "release_start_s": 96.903
         },
@@ -2767,6 +3034,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 96.981,
           "release_start_s": 97.155
         },
@@ -2777,6 +3045,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 97.233,
           "release_start_s": 97.407
         },
@@ -2787,6 +3056,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 98.745,
           "release_start_s": 99.171
         },
@@ -2797,6 +3067,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 99.25,
           "release_start_s": 99.424
         },
@@ -2807,6 +3078,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 99.502,
           "release_start_s": 99.676
         },
@@ -2817,6 +3089,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 99.754,
           "release_start_s": 100.18
         },
@@ -2827,6 +3100,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 100.258,
           "release_start_s": 100.432
         },
@@ -2837,6 +3111,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 100.51,
           "release_start_s": 100.684
         },
@@ -2847,6 +3122,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 100.762,
           "release_start_s": 100.936
         },
@@ -2857,6 +3133,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 101.014,
           "release_start_s": 101.188
         },
@@ -2867,6 +3144,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 101.266,
           "release_start_s": 101.441
         },
@@ -2877,6 +3155,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 101.519,
           "release_start_s": 101.693
         },
@@ -2887,6 +3166,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 101.771,
           "release_start_s": 102.197
         },
@@ -2897,6 +3177,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 102.779,
           "release_start_s": 103.205
         },
@@ -2907,6 +3188,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 103.283,
           "release_start_s": 103.457
         },
@@ -2917,6 +3199,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 103.535,
           "release_start_s": 103.709
         },
@@ -2927,6 +3210,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 103.787,
           "release_start_s": 104.213
         },
@@ -2937,6 +3221,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 104.292,
           "release_start_s": 104.466
         },
@@ -2947,6 +3232,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 104.544,
           "release_start_s": 104.718
         },
@@ -2957,6 +3243,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 104.796,
           "release_start_s": 104.97
         },
@@ -2967,6 +3254,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 105.048,
           "release_start_s": 105.222
         },
@@ -2977,6 +3265,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 105.3,
           "release_start_s": 105.474
         },
@@ -2987,6 +3276,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 106.813,
           "release_start_s": 107.239
         },
@@ -2997,6 +3287,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 107.317,
           "release_start_s": 107.491
         },
@@ -3007,6 +3298,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 107.569,
           "release_start_s": 107.743
         },
@@ -3017,6 +3309,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 107.821,
           "release_start_s": 108.247
         },
@@ -3027,6 +3320,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 108.325,
           "release_start_s": 108.499
         },
@@ -3037,6 +3331,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 108.578,
           "release_start_s": 108.752
         },
@@ -3047,6 +3342,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 108.83,
           "release_start_s": 109.004
         },
@@ -3057,6 +3353,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 109.082,
           "release_start_s": 109.256
         },
@@ -3067,6 +3364,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 109.334,
           "release_start_s": 109.508
         },
@@ -3077,6 +3375,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 109.586,
           "release_start_s": 109.76
         },
@@ -3087,6 +3386,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 109.838,
           "release_start_s": 110.264
         },
@@ -3097,6 +3397,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 110.594,
           "release_start_s": 110.712
         },
@@ -3107,6 +3408,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 110.72,
           "release_start_s": 110.838
         },
@@ -3117,6 +3419,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 110.846,
           "release_start_s": 111.02
         },
@@ -3127,6 +3430,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 111.099,
           "release_start_s": 111.273
         },
@@ -3137,6 +3441,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 111.351,
           "release_start_s": 111.525
         },
@@ -3147,6 +3452,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 111.603,
           "release_start_s": 111.777
         },
@@ -3157,6 +3463,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 111.855,
           "release_start_s": 112.281
         },
@@ -3167,6 +3474,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 112.359,
           "release_start_s": 112.533
         },
@@ -3177,6 +3485,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 112.611,
           "release_start_s": 112.785
         },
@@ -3187,6 +3496,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 112.863,
           "release_start_s": 113.037
         },
@@ -3197,6 +3507,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 113.115,
           "release_start_s": 113.289
         },
@@ -3207,6 +3518,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 113.367,
           "release_start_s": 113.541
         },
@@ -3217,6 +3529,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 113.62,
           "release_start_s": 113.794
         },
@@ -3227,6 +3540,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 113.872,
           "release_start_s": 114.046
         },
@@ -3237,6 +3551,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 114.124,
           "release_start_s": 114.298
         },
@@ -3247,6 +3562,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 114.628,
           "release_start_s": 114.746
         },
@@ -3257,6 +3573,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 114.754,
           "release_start_s": 114.872
         },
@@ -3267,6 +3584,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 114.88,
           "release_start_s": 115.054
         },
@@ -3277,6 +3595,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 115.132,
           "release_start_s": 115.306
         },
@@ -3287,6 +3606,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 115.384,
           "release_start_s": 115.558
         },
@@ -3297,6 +3617,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 115.636,
           "release_start_s": 115.81
         },
@@ -3307,6 +3628,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 115.888,
           "release_start_s": 116.314
         },
@@ -3317,6 +3639,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 116.393,
           "release_start_s": 116.567
         },
@@ -3327,6 +3650,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 116.645,
           "release_start_s": 116.819
         },
@@ -3337,6 +3661,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 117.149,
           "release_start_s": 117.323
         },
@@ -3347,6 +3672,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 117.401,
           "release_start_s": 117.575
         },
@@ -3357,6 +3683,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 117.653,
           "release_start_s": 117.827
         },
@@ -3367,6 +3694,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 117.905,
           "release_start_s": 118.079
         },
@@ -3377,6 +3705,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 118.157,
           "release_start_s": 118.331
         },
@@ -3387,6 +3716,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 118.914,
           "release_start_s": 119.34
         },
@@ -3397,6 +3727,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 119.418,
           "release_start_s": 119.592
         },
@@ -3407,6 +3738,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 119.67,
           "release_start_s": 119.844
         },
@@ -3417,6 +3749,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 119.922,
           "release_start_s": 120.348
         },
@@ -3427,6 +3760,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 120.426,
           "release_start_s": 120.6
         },
@@ -3437,6 +3771,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 120.678,
           "release_start_s": 120.852
         },
@@ -3447,6 +3782,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 120.93,
           "release_start_s": 121.104
         },
@@ -3457,6 +3793,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 121.182,
           "release_start_s": 121.356
         },
@@ -3467,6 +3804,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 121.435,
           "release_start_s": 121.609
         },
@@ -3477,6 +3815,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 121.687,
           "release_start_s": 121.861
         },
@@ -3487,6 +3826,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 121.939,
           "release_start_s": 122.365
         },
@@ -3497,6 +3837,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 122.695,
           "release_start_s": 122.813
         },
@@ -3507,6 +3848,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 122.821,
           "release_start_s": 122.939
         },
@@ -3517,6 +3859,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 122.947,
           "release_start_s": 123.121
         },
@@ -3527,6 +3870,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 123.199,
           "release_start_s": 123.373
         },
@@ -3537,6 +3881,7 @@
           "finger": "PINKY",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 123.451,
           "release_start_s": 123.625
         },
@@ -3547,6 +3892,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 123.703,
           "release_start_s": 123.877
         },
@@ -3557,6 +3903,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 123.956,
           "release_start_s": 124.382
         },
@@ -3567,6 +3914,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 124.46,
           "release_start_s": 124.634
         },
@@ -3577,6 +3925,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 124.712,
           "release_start_s": 124.886
         },
@@ -3587,6 +3936,7 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 125.216,
           "release_start_s": 125.39
         },
@@ -3597,6 +3947,7 @@
           "finger": "MIDDLE",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 125.468,
           "release_start_s": 125.642
         },
@@ -3607,6 +3958,7 @@
           "finger": "RING",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 125.72,
           "release_start_s": 125.894
         },
@@ -3617,220 +3969,884 @@
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 125.972,
           "release_start_s": 126.902
         }
       ],
       "left_hand_melody": [
         {
+          "time_s": 0,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": -0.078,
+          "release_start_s": 0.752
+        },
+        {
+          "time_s": 0,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": -0.078,
+          "release_start_s": 0.752
+        },
+        {
+          "time_s": 4.0336,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 3.956,
+          "release_start_s": 4.786
+        },
+        {
+          "time_s": 4.0336,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 3.956,
+          "release_start_s": 4.786
+        },
+        {
           "time_s": 8.0672,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 0.908,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 7.989,
-          "release_start_s": 8.163
+          "release_start_s": 8.819
+        },
+        {
+          "time_s": 8.0672,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 7.989,
+          "release_start_s": 8.819
+        },
+        {
+          "time_s": 12.1008,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 12.023,
+          "release_start_s": 12.853
+        },
+        {
+          "time_s": 12.1008,
+          "note": "E4",
+          "duration_s": 0.605,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 12.023,
+          "release_start_s": 12.55
         },
         {
           "time_s": 12.8571,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 1.26,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 12.779,
-          "release_start_s": 12.953
-        },
-        {
-          "time_s": 13.1092,
-          "note": "E4",
-          "duration_s": 1.008,
-          "finger": "MIDDLE",
-          "black_key": false,
-          "velocity": 0.7,
-          "press_start_s": 13.031,
           "release_start_s": 13.961
         },
         {
+          "time_s": 16.1345,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 16.056,
+          "release_start_s": 16.886
+        },
+        {
+          "time_s": 16.1345,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 16.056,
+          "release_start_s": 16.886
+        },
+        {
+          "time_s": 20.1681,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 20.09,
+          "release_start_s": 20.92
+        },
+        {
+          "time_s": 20.1681,
+          "note": "E4",
+          "duration_s": 0.605,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 20.09,
+          "release_start_s": 20.617
+        },
+        {
           "time_s": 20.9244,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 1.26,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 20.846,
-          "release_start_s": 21.02
+          "release_start_s": 22.028
         },
         {
-          "time_s": 21.1765,
-          "note": "E4",
-          "duration_s": 1.008,
-          "finger": "MIDDLE",
+          "time_s": 24.2017,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
           "black_key": false,
-          "velocity": 0.7,
-          "press_start_s": 21.099,
-          "release_start_s": 22.029
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 24.124,
+          "release_start_s": 24.954
+        },
+        {
+          "time_s": 24.2017,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 24.124,
+          "release_start_s": 24.954
+        },
+        {
+          "time_s": 29.2437,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 29.166,
+          "release_start_s": 29.996
+        },
+        {
+          "time_s": 29.2437,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 29.166,
+          "release_start_s": 29.996
         },
         {
           "time_s": 32.2689,
-          "note": "G4",
+          "note": "E4",
           "duration_s": 0.252,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 32.191,
           "release_start_s": 32.365
         },
         {
+          "time_s": 33.2773,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 33.199,
+          "release_start_s": 34.029
+        },
+        {
+          "time_s": 33.2773,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 33.199,
+          "release_start_s": 34.029
+        },
+        {
+          "time_s": 37.3109,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 37.233,
+          "release_start_s": 38.063
+        },
+        {
+          "time_s": 37.3109,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 37.233,
+          "release_start_s": 38.063
+        },
+        {
           "time_s": 40.3361,
-          "note": "G4",
+          "note": "E4",
           "duration_s": 0.252,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 40.258,
           "release_start_s": 40.432
         },
         {
+          "time_s": 41.3445,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 41.266,
+          "release_start_s": 42.096
+        },
+        {
+          "time_s": 41.3445,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 41.266,
+          "release_start_s": 42.096
+        },
+        {
+          "time_s": 46.3866,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 46.309,
+          "release_start_s": 47.139
+        },
+        {
+          "time_s": 46.3866,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 46.309,
+          "release_start_s": 47.139
+        },
+        {
           "time_s": 50.4202,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 0.908,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 50.342,
-          "release_start_s": 50.516
+          "release_start_s": 51.172
+        },
+        {
+          "time_s": 50.4202,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 50.342,
+          "release_start_s": 51.172
+        },
+        {
+          "time_s": 54.4538,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 54.376,
+          "release_start_s": 55.206
+        },
+        {
+          "time_s": 54.4538,
+          "note": "E4",
+          "duration_s": 0.605,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 54.376,
+          "release_start_s": 54.903
         },
         {
           "time_s": 55.2101,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 1.26,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 55.132,
-          "release_start_s": 55.306
-        },
-        {
-          "time_s": 55.4622,
-          "note": "E4",
-          "duration_s": 1.008,
-          "finger": "MIDDLE",
-          "black_key": false,
-          "velocity": 0.7,
-          "press_start_s": 55.384,
           "release_start_s": 56.314
         },
         {
+          "time_s": 58.4874,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 58.409,
+          "release_start_s": 59.239
+        },
+        {
+          "time_s": 58.4874,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 58.409,
+          "release_start_s": 59.239
+        },
+        {
+          "time_s": 62.521,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 62.443,
+          "release_start_s": 63.273
+        },
+        {
+          "time_s": 62.521,
+          "note": "E4",
+          "duration_s": 0.605,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 62.443,
+          "release_start_s": 62.97
+        },
+        {
           "time_s": 63.2773,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 1.26,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 63.199,
-          "release_start_s": 63.373
-        },
-        {
-          "time_s": 63.5294,
-          "note": "E4",
-          "duration_s": 1.008,
-          "finger": "MIDDLE",
-          "black_key": false,
-          "velocity": 0.7,
-          "press_start_s": 63.451,
           "release_start_s": 64.381
         },
         {
+          "time_s": 66.5546,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 66.477,
+          "release_start_s": 67.307
+        },
+        {
+          "time_s": 66.5546,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 66.477,
+          "release_start_s": 67.307
+        },
+        {
+          "time_s": 71.5966,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 71.519,
+          "release_start_s": 72.349
+        },
+        {
+          "time_s": 71.5966,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 71.519,
+          "release_start_s": 72.349
+        },
+        {
           "time_s": 74.6218,
-          "note": "G4",
+          "note": "E4",
           "duration_s": 0.252,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 74.544,
           "release_start_s": 74.718
         },
         {
+          "time_s": 75.6303,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 75.552,
+          "release_start_s": 76.382
+        },
+        {
+          "time_s": 75.6303,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 75.552,
+          "release_start_s": 76.382
+        },
+        {
+          "time_s": 79.6639,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 79.586,
+          "release_start_s": 80.416
+        },
+        {
+          "time_s": 79.6639,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 79.586,
+          "release_start_s": 80.416
+        },
+        {
           "time_s": 82.6891,
-          "note": "G4",
+          "note": "E4",
           "duration_s": 0.252,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 82.611,
           "release_start_s": 82.785
         },
         {
+          "time_s": 83.6975,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 83.62,
+          "release_start_s": 84.45
+        },
+        {
+          "time_s": 83.6975,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 83.62,
+          "release_start_s": 84.45
+        },
+        {
+          "time_s": 88.7395,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 88.662,
+          "release_start_s": 89.492
+        },
+        {
+          "time_s": 88.7395,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 88.662,
+          "release_start_s": 89.492
+        },
+        {
           "time_s": 92.7731,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 0.908,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.8,
+          "role": "melodia",
           "press_start_s": 92.695,
-          "release_start_s": 92.869
+          "release_start_s": 93.525
+        },
+        {
+          "time_s": 92.7731,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 92.695,
+          "release_start_s": 93.525
+        },
+        {
+          "time_s": 96.8067,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 96.729,
+          "release_start_s": 97.559
+        },
+        {
+          "time_s": 96.8067,
+          "note": "E4",
+          "duration_s": 0.605,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 96.729,
+          "release_start_s": 97.256
         },
         {
           "time_s": 97.563,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 1.26,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 97.485,
-          "release_start_s": 97.659
-        },
-        {
-          "time_s": 97.8151,
-          "note": "E4",
-          "duration_s": 1.008,
-          "finger": "MIDDLE",
-          "black_key": false,
-          "velocity": 0.7,
-          "press_start_s": 97.737,
           "release_start_s": 98.667
         },
         {
+          "time_s": 100.8403,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 100.762,
+          "release_start_s": 101.592
+        },
+        {
+          "time_s": 100.8403,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 100.762,
+          "release_start_s": 101.592
+        },
+        {
+          "time_s": 104.8739,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 104.796,
+          "release_start_s": 105.626
+        },
+        {
+          "time_s": 104.8739,
+          "note": "E4",
+          "duration_s": 0.605,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 104.796,
+          "release_start_s": 105.323
+        },
+        {
           "time_s": 105.6303,
-          "note": "G4",
-          "duration_s": 0.252,
+          "note": "E4",
+          "duration_s": 1.26,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.7,
+          "role": "melodia",
           "press_start_s": 105.552,
-          "release_start_s": 105.726
-        },
-        {
-          "time_s": 105.8824,
-          "note": "E4",
-          "duration_s": 1.008,
-          "finger": "MIDDLE",
-          "black_key": false,
-          "velocity": 0.7,
-          "press_start_s": 105.804,
           "release_start_s": 106.734
         },
         {
+          "time_s": 108.9076,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 108.83,
+          "release_start_s": 109.66
+        },
+        {
+          "time_s": 108.9076,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 108.83,
+          "release_start_s": 109.66
+        },
+        {
+          "time_s": 113.9496,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 113.872,
+          "release_start_s": 114.702
+        },
+        {
+          "time_s": 113.9496,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 113.872,
+          "release_start_s": 114.702
+        },
+        {
           "time_s": 116.9748,
-          "note": "G4",
+          "note": "E4",
           "duration_s": 0.252,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 116.897,
           "release_start_s": 117.071
         },
         {
+          "time_s": 117.9832,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 117.905,
+          "release_start_s": 118.735
+        },
+        {
+          "time_s": 117.9832,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 117.905,
+          "release_start_s": 118.735
+        },
+        {
+          "time_s": 122.0168,
+          "note": "B3",
+          "duration_s": 0.908,
+          "finger": "PINKY",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 121.939,
+          "release_start_s": 122.769
+        },
+        {
+          "time_s": 122.0168,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Em7",
+          "press_start_s": 121.939,
+          "release_start_s": 122.769
+        },
+        {
           "time_s": 125.042,
-          "note": "G4",
+          "note": "E4",
           "duration_s": 0.252,
           "finger": "INDEX",
           "black_key": false,
           "velocity": 0.9,
+          "role": "melodia",
           "press_start_s": 124.964,
           "release_start_s": 125.138
+        },
+        {
+          "time_s": 126.0504,
+          "note": "C4",
+          "duration_s": 0.908,
+          "finger": "RING",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 125.972,
+          "release_start_s": 126.802
+        },
+        {
+          "time_s": 126.0504,
+          "note": "E4",
+          "duration_s": 0.908,
+          "finger": "INDEX",
+          "black_key": false,
+          "velocity": 0.55,
+          "role": "acompanamiento",
+          "chord": "Am",
+          "press_start_s": 125.972,
+          "release_start_s": 126.802
         }
       ]
     },

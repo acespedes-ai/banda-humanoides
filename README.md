@@ -4,7 +4,7 @@ Arreglo del villancico *Los peces en el río* para tres robots Unitree con manos
 
 | Robot | Instrumento | Qué hace |
 |---|---|---|
-| **H1-2** | Teclado | Melodía con las dos manos y digitación fija: cada dedo se queda sobre su tecla y los brazos no se mueven |
+| **H1-2** | Teclado | Mano derecha fija en La4–Re5 (melodía). Mano izquierda fija en Si3–Mi4: toca Mi4 en lugar del Sol/Mi de la melodía y un bicordio cuando cambia el acorde. Ninguna mano se desplaza |
 | **G1 EDU** | Bongó | Golpes con la palma acolchada (codo) |
 | **G1 EDU** | Pandero brasileño (4 pares de platinelas) | Sacudidas y, en la versión extendida, golpes al parche |
 
@@ -17,12 +17,15 @@ El bajo y los acordes los reproduce una PC, sincronizada con la misma orden de i
 ## Estructura del repo
 
 ```
-Am_blancas_simple_119bpm.json           ← VERSIÓN OFICIAL (lo que leen los robots)
-Am_blancas_simple_119bpm.wav / .mid     ← mezcla completa
-Am_blancas_simple_119bpm_sin_acordes    ← mezcla sin la PC: solo lo que tocan los robots
-Am_blancas_simple_119bpm_teclado / _bongo / _pandero / _bongo_pandero   ← pistas por instrumento
-Am_blancas_simple_119bpm_pandero_brasil.wav   ← pandero con un sonido sintético alternativo
-extendida/                               ← versión extendida (melodía original, bongó en martillo, pandero con golpes)
+oficial/                                   ← VERSIÓN OFICIAL
+  Am_blancas_simple_119bpm.json            ← lo que leen los robots
+  audio/  Am_blancas_simple_119bpm.wav     ← mezcla completa
+          ..._sin_acordes.wav              ← sin la PC: solo lo que tocan los robots
+          ..._teclado / _bongo / _pandero / _bongo_pandero.wav   ← pistas por instrumento
+          ..._pandero_brasil.wav           ← pandero con un sonido sintético alternativo
+          ..._solo_mi.wav                  ← alternativa: la izquierda solo toca Mi4, sin bicordios
+  midi/   los mismos nombres en .mid
+extendida/                                 ← versión extendida, misma organización
 validacion/
   generar_arreglo.js       ← genera el JSON del arreglo
   validar_cinematica.js    ← valida velocidad y torque de los dedos y joints
@@ -60,18 +63,20 @@ Solo requiere [Node.js](https://nodejs.org/); no tiene dependencias.
 
 ```bash
 # Generar el arreglo
-node validacion/generar_arreglo.js                       # versión oficial
+node validacion/generar_arreglo.js                       # versión oficial (en oficial/)
 node validacion/generar_arreglo.js percusion=extendida   # versión extendida (en extendida/)
 node validacion/generar_arreglo.js bpm=100               # otro tempo
+node validacion/generar_arreglo.js izquierda=bajo        # mano izquierda: solo Mi4 (también acordes | mixto)
+node validacion/generar_arreglo.js registro=grave        # mano izquierda una octava abajo (Mi3–La3)
 
 # Validar dedos y joints (límites tomados de los URDF de unitree_ros)
-node validacion/validar_cinematica.js Am_blancas_simple_119bpm.json
+node validacion/validar_cinematica.js oficial/Am_blancas_simple_119bpm.json
 
-# Generar audio y MIDI
-node validacion/render_audio.js Am_blancas_simple_119bpm.json                # mezcla completa
-node validacion/render_audio.js Am_blancas_simple_119bpm.json solo=bongo     # solo un instrumento
-node validacion/render_audio.js Am_blancas_simple_119bpm.json acordes=no     # sin los acordes de la PC
-node validacion/render_audio.js Am_blancas_simple_119bpm.json sonido=brasil  # otro sonido de pandero
+# Generar audio y MIDI (se guardan en audio/ y midi/ junto al JSON)
+node validacion/render_audio.js oficial/Am_blancas_simple_119bpm.json                # mezcla completa
+node validacion/render_audio.js oficial/Am_blancas_simple_119bpm.json solo=bongo     # solo un instrumento
+node validacion/render_audio.js oficial/Am_blancas_simple_119bpm.json acordes=no     # sin los acordes de la PC
+node validacion/render_audio.js oficial/Am_blancas_simple_119bpm.json sonido=brasil  # otro sonido de pandero
 ```
 
 **Grabaciones reales:** si se ponen archivos WAV en una carpeta `muestras/` (`pandero_golpe.wav`, `pandero_sacudida.wav`, `bongo_macho.wav`, `bongo_hembra.wav`), el render los usa en lugar del sonido sintético.
